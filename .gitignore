@@ -1,8 +1,7 @@
-__pycache__/
+﻿__pycache__/
 *.py[cod]
-venv/
-.venv/
+*$py.class
+.pytest_cache/
+relatorios/
+*.csv
 .env
-*.json
-!README.md
-!requirements.txt
